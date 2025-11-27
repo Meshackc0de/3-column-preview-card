@@ -1,0 +1,126 @@
+.attribution { 
+    font-size: 11px;
+    text-align: center;
+    margin-top: 40px;
+     }
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+     }
+:root {
+    --Gold-500: hsl(31, 77%, 52%);
+    --Cyan-800: hsl(184, 100%, 22%);
+    --Green-950: hsl(179, 100%, 13%);
+    --transparent-white: hsla(0, 0%, 100%, 0.75);
+    --Gray-100: hsl(0, 0%, 95%);
+
+}   
+
+body {
+    background-color: var(--Gray-100);
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p {
+    color: var(--transparent-white);
+    font-family: 'Lexend Deca';
+    font-size: 15px;
+    font-weight: 400;
+}
+
+h2 {
+    font-family: 'Big Shoulders';
+    color: var(--Gray-100);
+    margin-bottom: 35px;
+}
+
+.sedans {
+    background-color: var(--Gold-500);
+    width: 22%;
+    height: auto;
+}
+
+.sedans button {
+    color: var(--Gold-500);
+    background-color: var(--Gray-100);
+    border-radius: 15px;
+    border: none;
+    font-family: 'Lexend Deca';
+    padding: 8px 16px;
+    margin-top: 50px;
+}
+
+.sedans button:hover {
+    transition: all ease 0.2s;
+    border: 1.15px solid var(--Gray-100);
+    background-color: var(--Gold-500);
+    color: var(--Gray-100);
+    cursor: pointer;
+}
+
+.cars-info {
+    width: 75%;
+    margin-left: 30px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.suvs {
+    background-color: var(--Cyan-800);
+    width: 22%;
+    height: auto;
+}
+
+.suvs button {
+    color: var(--Cyan-800);
+    background-color: var(--Gray-100);
+    border-radius: 15px;
+    border: none;
+    font-family: 'Lexend Deca';
+    padding: 8px 16px;
+    margin-top: 50px;
+}
+
+.suvs button:hover {
+    transition: all ease 0.2s;
+    border: 1.15px solid var(--Gray-100);
+    background-color: var(--Cyan-800);
+    color: var(--Gray-100);
+    cursor: pointer;
+}
+
+.luxury {
+    background-color: var(--Green-950);
+    width: 22%;
+}
+
+.luxury button {
+    color: var(--Green-950);
+    background-color: var(--Gray-100);
+    border-radius: 15px;
+    border: none;
+    font-family: 'Lexend Deca';
+    padding: 8px 16px;
+    margin-top: 50px;
+}
+
+.luxury button:hover {
+    transition: all ease 0.2s;
+    border: 1.15px solid var(--Gray-100);
+    background-color: var(--Green-950);
+    color: var(--Gray-100);
+    cursor: pointer;
+}
+
+
+/* Mobile design */
+
+@media screen and (max-width: 375px){
+    .card-container {
+        flex-direction: column;
+    }
+    
+}
