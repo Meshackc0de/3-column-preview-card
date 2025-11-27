@@ -122,5 +122,17 @@ h2 {
     .card-container {
         flex-direction: column;
     }
-    
+    .sedans {
+        width: 75%;
+    }
+
+    .cars-info {
+        width: 70%;
+    }
+    .suvs {
+        width: 75%;
+    }
+    .luxury {
+        width: 75%;
+    }
 }
